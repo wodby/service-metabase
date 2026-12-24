@@ -13,8 +13,8 @@ labels:
 
 options:
 - version: '0.65'
-  tag: v0.65.12.1
-  digest: sha256:92423202bbe3eba17606c2b1b30c3302e3566c81e9814cb6acf8d9a813e26bac
+  tag: v0.65.12.3
+  digest: sha256:f490facd72cf6da3b1167a242ffc19b364a0fd965c068335e5f80e19df99303a
   default: true
   eol: '2027-02-01T00:00:00+00:00'
 - version: '0.64'
