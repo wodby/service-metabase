@@ -18,12 +18,12 @@ options:
   default: true
   eol: '2027-02-01T00:00:00+00:00'
 - version: '0.64'
-  tag: v0.64.14
+  tag: v0.64.15
 
 # Metabase migrates its application database when a new version starts, and an
 # older version can't use the migrated database. All replicas are stopped
 # before the new version starts.
-  digest: sha256:9534998cc3af27c44c8c60b1148a17f4d4322379856e55b883069f575263b0cb
+  digest: sha256:c4e58a011d3e34c187b8495da907c23d412a095f37f3c6c707f235a0c7eb1713
   eol: '2027-12-01T00:00:00+00:00'
 deployment:
   strategy: recreate
